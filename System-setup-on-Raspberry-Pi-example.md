@@ -1,3 +1,5 @@
+Im folgenden Beispiel wird die Einrichtung an Hand eines Raspberry PI 3 mit bereits installiertem Rasbian beschrieben.
+
 # Basic installationRaspberry
 Basis ist eine Standard Rasbian Stretch Lite installation
 * Download Rasbian: https://cras.raspberrypi.org/downloads/raspbian/
